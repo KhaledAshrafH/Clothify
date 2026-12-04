@@ -1,4 +1,4 @@
-<img src="assets/readme-cover3.webp" alt="Clothify cover" width="100%" />
+<img src="assets/clothify.png" alt="Clothify cover" width="100%" />
 
 # Clothify-System
 
