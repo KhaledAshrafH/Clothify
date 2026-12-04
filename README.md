@@ -1,3 +1,5 @@
+<img src="assets/readme-cover3.webp" alt="Clothify cover" width="100%" />
+
 # Clothify-System
 
 This is my graduation project as a front end engineer intern in Banque Misr (Digital Factory). This project was developed by one backend and three front end developers (web, android, and iOS). I was responsible for the web front end using Angular and Bootstrap.
@@ -99,5 +101,14 @@ I would appreciate any feedback or suggestions for improving this project. You c
 
 
 
-## License
-This project is licensed under the MIT License. This means that you can use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software, as long as you include the original license and a notice stating the changes that you made.
+## 📄 License
+
+Distributed under the **MIT License**. See [`LICENSE.md`](LICENSE.md) for details.
+
+---
+
+<div align="center">
+  <sub>Built by <a href="https://github.com/KhaledAshrafH">Khaled Ashraf</a> &nbsp;·&nbsp; <a href="https://khaledashraf.vercel.app/en">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/5aleda4rf">LinkedIn</a></sub>
+  <br />
+  <sub>If you find this project useful, consider giving it a ⭐</sub>
+</div>
